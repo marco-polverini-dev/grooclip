@@ -1,0 +1,14 @@
+# macOS
+.DS_Store
+
+# Xcode local state
+xcuserdata/
+*.xcuserstate
+DerivedData/
+build/
+
+# Swift Package Manager local output
+.build/
+
+# Internal development notes
+grooclip-development-plan.md
