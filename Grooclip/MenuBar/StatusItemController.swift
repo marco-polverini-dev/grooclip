@@ -22,10 +22,13 @@ final class StatusItemController: NSObject {
         super.init()
 
         if let button = statusItem.button {
-            let configuration = NSImage.SymbolConfiguration(pointSize: 15, weight: .medium)
-            let image = NSImage(systemSymbolName: "doc.on.doc", accessibilityDescription: String(localized: "Grooclip"))
+            let configuration = NSImage.SymbolConfiguration(pointSize: 15, weight: .semibold)
+            let image = NSImage(
+                systemSymbolName: "doc.on.doc.fill",
+                accessibilityDescription: String(localized: "Grooclip")
+            )?.withSymbolConfiguration(configuration)
             image?.isTemplate = true
-            button.image = image?.withSymbolConfiguration(configuration)
+            button.image = image
             button.toolTip = String(localized: "Apri Grooclip")
             button.target = self
             button.action = #selector(handleStatusItemClick(_:))
